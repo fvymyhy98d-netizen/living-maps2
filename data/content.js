@@ -53,7 +53,7 @@ window.SITE_CONTENT = {
       "githubUrl": ""
     },
     "collab": {
-      "syncTs": 1798161906097,
+      "syncTs": 1798161925341,
       "roster": {},
       "tokenVault": {
         "v": 1,
@@ -1155,7 +1155,7 @@ window.SITE_CONTENT = {
         },
         {
           "type": "table",
-          "title": "",
+          "title": "你",
           "headers": [
             "规模",
             "参数量",
@@ -1193,7 +1193,7 @@ window.SITE_CONTENT = {
               "真正有实用能力的起点"
             ]
           ],
-          "_ts": 1798161906092
+          "_ts": 1798161925338
         },
         {
           "type": "paragraph",
