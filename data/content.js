@@ -53,7 +53,7 @@ window.SITE_CONTENT = {
       "githubUrl": ""
     },
     "collab": {
-      "syncTs": 1798161811813,
+      "syncTs": 1798161906097,
       "roster": {},
       "tokenVault": {
         "v": 1,
@@ -1155,7 +1155,7 @@ window.SITE_CONTENT = {
         },
         {
           "type": "table",
-          "title": "同一套代码，只改两个数字",
+          "title": "",
           "headers": [
             "规模",
             "参数量",
@@ -1192,7 +1192,8 @@ window.SITE_CONTENT = {
               "多卡数周",
               "真正有实用能力的起点"
             ]
-          ]
+          ],
+          "_ts": 1798161906092
         },
         {
           "type": "paragraph",
