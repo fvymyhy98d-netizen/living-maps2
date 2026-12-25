@@ -53,7 +53,7 @@ window.SITE_CONTENT = {
       "githubUrl": ""
     },
     "collab": {
-      "syncTs": 1798160819830,
+      "syncTs": 1798160823321,
       "roster": {},
       "tokenVault": {
         "v": 1,
@@ -1071,7 +1071,7 @@ window.SITE_CONTENT = {
       "icon": "📐",
       "label": "定规模",
       "title": "定规模：一张卡到底能装多大的模型",
-      "description": "参数量不是拍脑袋定的，是从显存和算力预算反推出来的。。",
+      "description": "参数量不是拍脑袋定的，是从显存和算力预算反推出来的。",
       "heroAlign": "",
       "parent": "domain",
       "blocks": [
