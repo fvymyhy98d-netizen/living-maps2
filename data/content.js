@@ -53,7 +53,7 @@ window.SITE_CONTENT = {
       "githubUrl": ""
     },
     "collab": {
-      "syncTs": 1798160189413,
+      "syncTs": 1798160190703,
       "roster": {},
       "tokenVault": {
         "v": 1,
@@ -102,8 +102,8 @@ window.SITE_CONTENT = {
           "type": "callout",
           "tone": "blue",
           "title": "一句话",
-          "text": "这十二个环节**是一条因果链**",
-          "_ts": 1798160189384
+          "text": "这十二个环节**是一条因果链。**",
+          "_ts": 1798160190697
         },
         {
           "type": "paragraph",
