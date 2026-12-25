@@ -53,7 +53,7 @@ window.SITE_CONTENT = {
       "githubUrl": ""
     },
     "collab": {
-      "syncTs": 1798160299909,
+      "syncTs": 1798160325389,
       "roster": {},
       "tokenVault": {
         "v": 1,
@@ -116,11 +116,6 @@ window.SITE_CONTENT = {
           "type": "heading",
           "level": 2,
           "text": "关键词（点进去展开）"
-        },
-        {
-          "type": "paragraph",
-          "text": "",
-          "_ts": 1794228898247
         },
         {
           "type": "table",
