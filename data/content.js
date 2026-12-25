@@ -53,7 +53,7 @@ window.SITE_CONTENT = {
       "githubUrl": ""
     },
     "collab": {
-      "syncTs": 1798160174473,
+      "syncTs": 1798160175405,
       "roster": {},
       "tokenVault": {
         "v": 1,
@@ -102,8 +102,8 @@ window.SITE_CONTENT = {
           "type": "callout",
           "tone": "blue",
           "title": "一句话",
-          "text": "这十二个环节不是**是一条因果链**：每一个都在补上一个留下的缺陷。所以顺序换不了，也很难跳。",
-          "_ts": 1798160174428
+          "text": "这十二个环节**是一条因果链**：每一个都在补上一个留下的缺陷。所以顺序换不了，也很难跳。",
+          "_ts": 1798160175386
         },
         {
           "type": "paragraph",
