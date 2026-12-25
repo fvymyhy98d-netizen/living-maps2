@@ -53,7 +53,7 @@ window.SITE_CONTENT = {
       "githubUrl": ""
     },
     "collab": {
-      "syncTs": 1798160325389,
+      "syncTs": 1798160819830,
       "roster": {},
       "tokenVault": {
         "v": 1,
@@ -1071,7 +1071,7 @@ window.SITE_CONTENT = {
       "icon": "📐",
       "label": "定规模",
       "title": "定规模：一张卡到底能装多大的模型",
-      "description": "参数量不是拍脑袋定的，是从显存和算力预算反推出来的。顺序反了，会白干两周。",
+      "description": "参数量不是拍脑袋定的，是从显存和算力预算反推出来的。。",
       "heroAlign": "",
       "parent": "domain",
       "blocks": [
@@ -1277,7 +1277,8 @@ window.SITE_CONTENT = {
           "title": "还要讨论",
           "text": "- 16 字节/参数是 fp32 混合精度的估算；用 bf16 + 8-bit 优化器（如 bitsandbytes）能压到 6—10 字节，但会引入数值问题。\n- 1:20 这个比例在中文上是否成立，我们没有独立验证；中文的 token 效率比英文低，可能需要更多 token 才能达到同等效果。"
         }
-      ]
+      ],
+      "descStyle": {}
     },
     {
       "id": "n-data",
