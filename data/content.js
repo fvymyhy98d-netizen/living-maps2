@@ -53,7 +53,7 @@ window.SITE_CONTENT = {
       "githubUrl": ""
     },
     "collab": {
-      "syncTs": 1798161649938,
+      "syncTs": 1798161654795,
       "roster": {},
       "tokenVault": {
         "v": 1,
@@ -1126,10 +1126,6 @@ window.SITE_CONTENT = {
           "_ts": 0
         },
         {
-          "type": "md",
-          "text": "## 这里是小标题\n\n正文支持 **加粗**、*斜体*、__下划线__、~~删除线~~、==高亮==\n\n- 列表一\n- 列表二\n\n| 列A | 列B |\n|---|---|\n| 内容1 | 内容2 |"
-        },
-        {
           "type": "chart",
           "chartType": "pie",
           "title": "一个参数的 16 字节花在哪",
@@ -1146,6 +1142,10 @@ window.SITE_CONTENT = {
             4
           ],
           "unit": "字节"
+        },
+        {
+          "type": "md",
+          "text": "## 这里是小标题\n\n正文支持 **加粗**、*斜体*、__下划线__、~~删除线~~、==高亮==\n\n- 列表一\n- 列表二\n\n| 列A | 列B |\n|---|---|\n| 内容1 | 内容2 |"
         },
         {
           "type": "heading",
